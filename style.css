@@ -1,0 +1,409 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+
+.sec1 {
+      font-family: 'Poppins', sans-serif;
+      background-color: #0d5c72;
+      color: #333;
+      text-align: center;
+      margin: 0;
+      padding: 0;
+      height: 30rem;
+      margin-bottom: 100px;
+    }
+
+.sec1 h1 {
+    padding-top: 20px;
+      color: white;
+      font-size: 2.5em;
+      margin: 30px 0;
+      letter-spacing: 2px;
+    }
+
+   .sec1 .container {
+      display: flex;
+      justify-content: center;
+      align-items: flex-start;
+      gap: 30px;
+      flex-wrap: wrap;
+    }
+
+    .sec1 .box {
+      width: 250px;
+      height: 20rem;
+      background-color: white;
+      border-radius: 10px;
+      box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+      overflow: hidden;
+
+    }
+
+    .sec1 .box h2 {
+      margin: 0;
+      height: 30px;
+      color: white;
+      padding: 10px 0;
+      font-size: 1.2em;
+      letter-spacing: 1px;
+    }
+
+    .sec1 .fruits h2 {
+      background: linear-gradient(to right, #8bc34a, #cddc39);
+    }
+
+    .sec1 .vegetables h2 {
+      background: linear-gradient(to right, #7b1fa2, #ba68c8);
+    }
+
+    .sec1 .groceries h2 {
+      background: linear-gradient(to right, #f44336, #ff9800);
+    }
+
+   .sec1 ol, ul {
+      text-align: left;
+      padding: 20px 20px;
+      margin:0;
+      background-color: #f7f7f7;
+    }
+
+   .sec1 ol li, ul li {
+      margin: 8px 0;
+      font-weight: 500;
+      margin: 20px 0;
+      font-size: 20px;
+    }
+
+    .sec1 ol li{
+        background-color: #cddc39;
+    }
+
+    .sec1 .vegetables ul li {
+        background-color: #ba68c8;
+    }
+
+    .sec1 .groceries ul li {
+        background-color: #ff9800;
+    }
+
+   .sec1 ul.square {
+      list-style-type: square;
+    }
+
+   .sec1 ul.circle {
+      list-style-type: disc;
+    }
+
+    /* Responsive */
+    @media (max-width: 700px) {
+        .sec1 {
+            height: auto;
+            padding: 5px;
+
+        }
+     .sec1 .container {
+        flex-direction: column;
+        align-items: center;
+      }
+    }
+
+
+    /* Second Assignment */
+
+    .sec2 {
+        margin: 100px 20px;
+        width: 100%;
+        height: auto;
+    }
+
+    @media  (max-width:650px) {
+        .sec2{
+            margin: 0;
+        }
+
+       .sec2 h1{
+            font-size: 30px;
+        }
+        
+    }
+
+    /* Third Assignment */
+
+    .sec3 {
+        margin-left: 400px;
+        margin-bottom: 100px;
+        width: 600px;
+        height: 450px;
+        background-color: yellow;
+    }
+
+    .sec3 h1 {
+        text-align: center;
+        padding: 20px 0;
+    }
+
+    .sec3 .table1{
+        width: 500px;
+        height: 200px;
+        margin-left: 50px;
+        
+    }
+
+    .table1 th {
+        height: 30px;
+        background-color: red;
+        color: white;
+        font-size: 21px;
+    }
+
+    .table1 td {
+        background-color: rgb(4, 191, 4);
+        font-size: 20px;
+    }
+
+    th, td {
+     
+        border-spacing: 5px;
+        text-align: center;
+    }
+
+
+/* Fourth Assignment */
+
+.sec4 table {
+  margin: 100px 0 100px 400px;
+  width: 600px;
+}
+
+ table, th, td {
+        border: 1px solid black;
+        border-spacing: 3px;
+    }
+
+.sec4 table th{
+  border: 1px solid black;
+        height: 30px;
+        background-color: #00b7ef;
+        color: black;
+        font-size: 21px;
+        font-weight: bold;
+    }
+
+   .sec4 .table td {
+    border: 1px solid black;
+        background-color: rgb(4, 191, 4);
+        font-size: 20px;
+    }
+
+   .sec4 th, td {
+     border: 1px solid black;
+        border-spacing: 10px;
+        text-align: center;
+        padding: 10px;
+        font-size: 18px;
+    }
+    .sec4 .model-heading {
+      background-color: yellow;
+      font-size: 18px;
+      font-weight:bold;
+      
+    }
+
+    /* Fifth Assignment */
+.sec5 {
+        font-family: Arial, sans-serif;
+        margin:0;
+        padding:20px;
+        background:#f6f6f6;
+    }
+
+   .sec5 table{
+        width:100%;
+        border-collapse:collapse;
+        background:white;
+        text-align:center;
+    }
+
+    .sec5 th, td{
+        padding:18px;
+        border:1px solid #ddd;
+    }
+
+   .sec5  th{
+        font-size:22px;
+        letter-spacing:1px;
+        background:#fafafa;
+    }
+
+    .sec5 .price{
+        font-size:45px;
+        font-weight:bold;
+        color:#333;
+    }
+
+   .sec5  .price span{
+        font-size:18px;
+    }
+
+    .sec5 .btn{
+        background:#0a1a33;
+        color:white;
+        padding:10px 20px;
+        border-radius:4px;
+        display:inline-block;
+        text-decoration:none;
+    }
+
+   .sec5  .popular{
+        border:3px solid #e6955a !important;
+    }
+
+    .sec5 .popular-title{
+        color:#e66b2d;
+        font-weight:bold;
+    }
+
+    .sec5 .popular-btn{
+        background:#e6955a !important;
+    }
+
+   .sec5 b{
+        color:#000;
+    }
+
+    /* Sixth assignment */
+
+    .sec6 {
+        font-family: "Times New Roman", serif;
+        padding: 30px;
+    }
+
+    .sec6 h2{
+        text-align:center;
+        font-style:italic;
+        margin-bottom:20px;
+    }
+
+   .sec6 table{
+        width:80%;
+        margin:auto;
+        border-collapse:collapse;
+        font-size:20px;
+        text-align:center;
+    }
+
+   .sec6 th, td{
+        border:2px solid black;
+        padding:15px;
+    }
+
+   .sec6 th{
+        font-weight:bold;
+    }
+
+    /* Seventh Assignment */
+
+    .sec7 {
+        font-family: Arial, sans-serif;
+        margin: 100px auto;
+        padding: 0;
+        background: #f8f4ec;
+    }
+
+   .sec7 header {
+        background: #00458b;
+        color: white;
+        text-align: center;
+        padding: 25px;
+        font-size: 32px;
+        letter-spacing: 1px;
+    }
+
+   .sec7 .container {
+        width: 90%;
+        margin: auto;
+        padding: 30px 0;
+    }
+
+    /* MENU SECTION */
+   .sec7 h2 {
+        color: #8b3d00;
+        margin-bottom: 20px;
+        text-align: center;
+    }
+
+   .sec7 .menu-section {
+        background: #fff;
+        padding: 20px;
+        border-radius: 8px;
+        box-shadow: 0 0 10px #cccccc;
+        margin-bottom: 40px;
+    }
+
+   .sec7 ul {
+        padding-left: 25px;
+        font-size: 18px;
+        line-height: 30px;
+    }
+
+   .sec7 ul li {
+        list-style-type: square;
+        margin-bottom: 5px;
+        background-color: #9fc1e2;
+    }
+
+    /* Eighth Assignment */
+
+
+     .sec8 {
+        font-family: Arial, sans-serif;
+        margin: 0;
+        padding: 0;
+        background: white;
+    }
+
+   .sec8 header {
+        background: #00458b;
+        color: white;
+        text-align: center;
+        padding: 25px;
+        font-size: 32px;
+        letter-spacing: 1px;
+        text-align: center;
+    }
+
+   .sec8 .container {
+        width: 90%;
+        margin: auto;
+        padding: 30px 0;
+    }
+.sec8 h2 {
+        color: #00458b;
+        margin-bottom: 20px;
+        text-align: center;
+        text-align: center;
+    }
+
+    .sec8 table {
+        width: 100%;
+        border-collapse: collapse;
+        margin-top: 20px;
+        background: white;
+        box-shadow: 0 0 10px #ccc;
+    }
+
+    .sec8 th {
+        background:#00458b ;
+        font-weight: bold;
+        color: white;
+    }
+
+   .sec8 th, td {
+        border: 2px solid #01264b;
+        padding: 14px;
+        text-align: center;
+        font-size: 18px;
+    }
+
+  
